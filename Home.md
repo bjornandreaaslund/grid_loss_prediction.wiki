@@ -21,6 +21,7 @@ Schedule
 * * Scaling
 * * Feature engineering
 * * * Fourier?
+* * * Binary variable for holidays
 * * * Non-linear combination
 * 20.10 and 22.10
 * * Create evaluation metric - function in python
